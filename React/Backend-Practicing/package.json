@@ -1,0 +1,13 @@
+{
+  "name": "backend_task1",
+  "version": "1.0.0",
+  "description": "practice on backend using express.js",
+  "main": "server.js",
+  "repository": "url",
+  "author": "author",
+  "license": "license",
+  "private": null,
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
