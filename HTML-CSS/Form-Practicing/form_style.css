@@ -1,0 +1,156 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+
+
+body {
+    
+    font-family: Arial, Helvetica, sans-serif;
+    color:black;
+    background-image: url(form.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+h1 {
+    font-weight: bold;
+    font-style: italic;
+}
+
+form {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 0 10px grey;
+    padding: 20px;
+    margin: 50px auto;
+    max-width: 600px;
+    
+
+}
+
+.form-container {
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 20px;
+
+}
+
+.form-section {
+
+    width: 100%;
+    margin: 10px 0;
+}
+
+input[type="text"],
+input[type="cnic"],
+input[type="email"],
+input[type="number"],
+
+select{
+
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 40px;
+    box-sizing: border-box;
+
+}
+
+input[type="text"]:focus,
+input[type="cnic"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+
+select:focus {
+
+    border-color: darkslategrey;
+    box-shadow: 0 0 5px cornflowerblue;
+
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+button[type="submit"] {
+
+    width: 100%;
+    max-width: 600px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: darkslategrey;
+    border-radius: 5px;
+    border: none;
+    color: black;
+}
+
+button[type="submit"]:hover {
+
+    background-color: olive;
+}
+
+footer ul {
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: #333;
+    padding: 10px;
+    margin-top: 30px;
+    list-style: none;
+    border-radius: 5px;
+}
+
+footer ul a {
+
+    text-decoration: none;
+    color:wheat;
+}
+
+ul {
+
+
+    list-style-type: none;
+    display: flex;
+    color: #ccc;
+    background-color: #333;
+    justify-content: space-evenly;
+
+}
+li a {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    flex-direction: row;
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+
+li a:hover {
+
+    background-color:cadetblue;
+
+}

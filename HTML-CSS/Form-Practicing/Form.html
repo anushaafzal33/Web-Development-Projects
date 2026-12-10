@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> forms </title>
+
+    <link rel="stylesheet" href="form_style.css" type="text/css">
+</head>
+<body>
+    
+<header>
+
+ <nav>
+    <ul>
+
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Blog</a></li>
+        
+    </ul>
+
+ </nav>
+
+</header>
+
+<main>
+
+    <form action="thank.html" method="post">
+
+            <h1> Conference Online Registration</h1>
+            <p>Please fill in the forn below. We'll consider you as soon as possible.</p>
+
+        <div class="form-container">
+
+            <div class="form-section">
+
+                    <fieldset>
+                        <label for="user Information"> <legend> User Information </legend> </label>
+            
+                        <label for="firstname">First Name:</label>
+                        <input type="text" name="firstname" maxlength="10" placeholder="enter your first name" required>
+                        
+                        <label for="lastName">Last Name:</label>
+                        <input type="text" name="lastName" maxlength="10" placeholder="enter your last name " required>
+    
+                        <label for="date of birth">Date Of Birth :</label>
+                        <input type="date" name="date" value="date">
+
+                        <label for="gender"> Gender:</label>
+                        <input type="radio" name="gender" value="female"> Female
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="other"> Other
+
+                        <label for="email"> Email:</label>
+                        <input type="email" name="email" placeholder="enter your email " required>
+    
+                        <label for="number">Mobile Number:</label>
+                        <input type="number" name="mobileNumber" placeholder="enter your mobile number" required>
+    
+                    </fieldset>
+
+            </div>
+
+            <div class="form-section">
+                    <fieldset>
+
+                        <label for="address"> <legend> User Address </legend> </label>
+
+                        <label for="address">Address:</label>
+                        <input type="text" name="address" required>
+
+                        <label for="city">City:</label>
+                        <select name="city" id="city">
+
+                            <option value="Select Your City">Select Your City</option>
+                            <option value="Peshawar">Peshawar</option>
+                            <option value="Karachi">Karachi</option>
+                            <option value="Islamabad">Islamabad</option>
+                            <option value="lahore">lahore</option>
+                            <option value="Quetta">Quetta</option>
+
+                        </select>
+
+                        <label for="state/provience">State / Provience: </label>
+                        <select name="Provience" id="Provience">
+
+                            <option value="Select your provience">Select your Provience</option>
+                            <option value="kpk" selected>khyber Pakhtun Khwa</option>
+                            <option value="sindh">Sindh</option>
+                            <option value="punjab">Punjab</option>
+                            <option value="balochistan">Balochistan</option>
+
+                        </select>
+
+                       <label for="country">Country: </label>
+                         <select name="country" id="country">
+
+                            <option value=" select your country "> Select Your Country </option>
+                            <option value=" pakistan "> pakistan </option>
+                            <option value=" new zealand "> new zealand </option>
+                            <option value=" maldives  "> maldives </option>
+                
+                        </select>
+
+                        <label for="postal-code">Postal-code:</label>
+                        <input type="text"  >
+    
+                    </fieldset>
+
+            </div>
+
+            <div class="form-section">
+
+                <label for="checkbox">First time to attend this conference ?</label>
+                <input type="checkbox" name="checkbox" value="checkbox"> Yes
+                <input type="checkbox" name="checkbox" value="checkbox"> No 
+
+               <label for="checkbox"> I will attend :</label>
+                <input type="checkbox" value="checkbox" name="checkbox"> Event-1
+                <input type="checkbox" value="checkbox" name="checkbox"> Event-2
+                <input type="checkbox" value="checkbox" name="checkbox"> Event-3 
+
+                <label for="cnic">Upload CNIC:</label>
+                <input type="cnic" name="cnic" accept=".pdf, .docx" required>
+
+            </div>
+
+
+            <div>
+
+                <button type="submit"><a href="thank.html"></a> Submit </button>
+
+            </div>
+
+        </div>
+    </form>
+
+</main>
+
+<footer>
+
+        <ul>
+
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Contact</a></li>
+           
+        </ul>
+
+</footer>
+
+
+</body>
+</html>
