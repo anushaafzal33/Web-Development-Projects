@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch data with post</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <style>
+      /* General body styling */
+      body {
+        font-family: Arial, sans-serif;
+        /* background-color: #e3e6dd; */
+         background-color: #eff0ec;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Container styling */
+      .container {
+        margin-top: 50px;
+        padding: 20px;
+        background-color: #c3c6bd;
+        max-width: 90%;
+        width: 800px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .post-container {
+        margin: 50px auto;
+        padding: 20px;
+      } 
+
+      /* Search section styling */
+      .search-section {
+        margin-bottom: 30px;
+      }
+
+      .search-section form {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .search-section input {
+        border: 2px solid #007bff;
+        border-radius: 4px;
+        padding: 10px;
+        font-size: 1rem;
+      }
+
+      .search-section button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .search-section button:hover {
+        background-color: #0056b3;
+      }
+
+      /* User info styling */
+      .user-data {
+        margin-bottom: 30px;
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        text-align: center;
+        font-size: 1rem;
+        color: #666;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .user-data p {
+        margin: 5px 0;
+        font-size: 1.2rem;
+        color: #333;
+      }
+
+      /* General table styling */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+
+      table th,
+      table td {
+        padding: 10px;
+        text-align: left;
+        border: 1px solid #ddd;
+      }
+
+      table th {
+        
+        color: rgb(7, 4, 4);
+        font-weight: bold;
+      }
+
+      table tr:nth-child(even) {
+        background-color: #f8f9fa;
+      }
+
+      table tr:hover {
+        background-color: #e9ecef;
+        cursor: pointer;
+      }
+
+      table td {
+        color: #414141;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card-container">
+        <div class="search-section">
+          <form onsubmit="handleUserInput(event)" class="d-flex gap-2 shadow-sm">
+            <input
+              type="search"
+              name="userInput"
+              class="form-control"
+              id="userId-search"
+              placeholder="Enter User's ID"
+            />
+            <button type="submit" class="btn btn-primary px-4 shadow-sm">
+              Search
+            </button>
+          </form>
+        </div>
+
+        <div class="user-data" id="userInfo">
+          <div class="text-center" style="font-size: 3rem;">
+            <p class="mt-1">Information according to the User ID!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="post-container">
+      <h1>POST'S!</h1>
+      <div id="userPosts"> </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
