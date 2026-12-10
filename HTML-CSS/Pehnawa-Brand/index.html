@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <style>
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: Arial, sans-serif;
+}
+/* Navigation bar */
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+li a {
+  display: flex;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  flex-direction: row;
+
+}
+
+
+li a:hover {
+  background-color:cadetblue;
+}
+
+/* logo with search bar*/
+.logo {
+
+    background-color: #343a40;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo img {
+
+    height: 70px;
+
+}
+
+.bar {
+    margin-left: auto;
+}
+
+.bar input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    margin-right: 5px;
+
+}
+
+/* CAREGORIES  */
+.categories {
+            display: flex;
+            align-items: center;
+            justify-content:center;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .category {
+            background-color: rgb(112, 108, 108);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            justify-content: center;
+            transition: transform 0.3s;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 20px;
+        }
+
+        .category img {
+            max-width: 100%;
+            border-radius: 10px;
+            height: auto;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .category h2 {
+            margin: 10px 0;
+            color: #060606;
+        }
+
+        .category p {
+            color: #020202;
+        }
+
+        .category:hover {
+            transform: translateY(-20px);
+        }
+
+
+/* FOOTER  */
+        footer ul {
+            display: flex;
+            flex-direction: column;
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        footer ul a {
+            color: #ffc107;
+            text-decoration: none;
+        }
+
+/* new arrival portion  */
+
+.indexcard-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+
+.indexcard {
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px black;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 250px;
+    max-width: 300px;
+
+}
+
+.indexcard img {
+    width: 100%;
+    max-width: 100%;
+    height:250px;
+   
+}
+
+.indexcard h2 {
+    margin-top: 10px;
+    font-size: 1.5rem;
+}
+
+.indexcard p {
+    color: #666666;
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color:dimgray;
+   
+}
+
+
+
+
+   </style>
+
+</head>
+<body>
+    
+
+    <header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li style="display: flex; margin-left: 1300px; flex-wrap: wrap; max-height: fit-content; margin-top: -20px; justify-content: center; align-items: center; ">
+                <a href="order-form.html"><img src="cart.jpeg" alt="cart" height="40px" display="flex" margin-top="-3px"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <div class="logo">
+            <img src="logo.jpeg" alt="Pehanawa">
+           
+            <h1>PEHNAWA </h1>
+            <nav>
+                <div class="bar">
+
+                    <input type="text" placeholder="search" size="30px" width="20px">
+                    <button>Search </button>
+                </div>
+            </nav>
+        </div>
+
+
+        <section class="categories">
+            <div class="category">
+                <a href="western.html">
+                    <img src="image11.jpeg" alt="Western Collection">
+                    <h2><a href="western.html"></a>Western Collection</h2>
+                   
+                </a>
+            </div>
+    
+            <div class="category">
+                <a href="eastern.html">
+                    <img src="image22.jpeg" alt="Eastern Collection"  >
+                   <h2><a href="eastern.html"></a>Eastern Collection</h2>
+                   
+                </a>
+            </div>
+    
+            <div class="category">
+                <a href="bags.html">
+                    <img src="image33.jpeg" alt="Bags Collection">
+                    <h2> <a href="bags.html"></a>Bags Collection </h2>
+                    
+                </a>
+            </div>
+        </section>
+
+       <h1><center>BEST SELLING </center></h1>
+        
+        <div class="indexcard-container">
+            <div class="indexcard">
+                <img src="index1.webp" alt="Dress 1">
+                <h2>3 piece Velvet Suit </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index2.webp" alt="Dress 2">
+                <h2>Stiched 3 Piece </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index3.webp" alt="Dress 3">
+                <h2>Organaza Suit  </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index4.webp" alt="Dress 4">
+                <h2>3 piece Cambirc </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index5.jfif" alt="Dress 5">
+                <h2> 3 Piece Tissue </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index6.jfif" alt="Dress 6">
+                <h2>3 Piece Bernout </h2>    
+                <button>Quick View</button>
+            </div>
+
+            
+           
+
+            <div class="indexcard">
+                <img src="index7.jfif" alt="Dress 7">
+                <h2>3 Piece Organaza </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index8.jfif" alt="Dress 8">
+                <h2>Indian Sari </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index9.jfif" alt="Dress 9">
+                <h2> Chambray Frock</h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index101.jfif" alt="Dress 10">
+                <h2>3 Piece Cambirc </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index102.webp" alt="Dress 11">
+                <h2>3 Piece Chambray Katan </h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index103.jfif" alt="Dress 12">
+                <h2> Angela Frock</h2>    
+                <button>Quick View</button>
+            </div>
+
+            <div class="indexcard">
+                <img src="index104.jfif" alt="Dress 12">
+                <h2> 3 Piece Paper Suit </h2>    
+                <button>Quick View</button>
+            </div>
+
+
+            <div class="indexcard">
+                <img src="index105.jfif" alt="Dress 12">
+                <h2>3 Piece Organaza </h2>    
+                <button>Quick View</button>
+            </div>
+
+        </div>
+
+    </main>
+
+   
+    
+    
+    <footer>
+
+        <ul>
+            <li><a href="signin.html"> Sign Up </a></li>
+            <li><p>subscript to get special offers !</li>
+            <li><a href="#"> Privacy Policy</a></li>
+            <li><a href="#"> About Us </a></li>
+            <li><a href="client.html"> Customers Reviews </a></li>
+            <li><a href="#">Exchange & Refund</a></li>
+            <li><a href="#">Times & Cnditions </a></li>
+            <p>&copy; 2025 Pehanawa. All Rights Reserved./p>
+        </ul>
+
+       
+    </footer>
+
+
+
+</body>
+</html>

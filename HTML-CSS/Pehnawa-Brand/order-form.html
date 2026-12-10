@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    
+body{
+    color: black;
+ background-image:url(2-image.avif);
+background-repeat: no-repeat;
+background-size: cover;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        margin: 50px auto;
+        max-width: 600px;
+        background: rgba(255, 255, 255, 0.8);
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+         
+      }
+      
+      .form-container {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 20px;
+      }
+      
+      .form-section {
+        width: 100%;
+        margin: 10px 20[x];
+      }
+      
+      label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: bold;
+        
+      
+      }
+      
+      
+      
+      input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="address"] input[type="date"] input[type="radio"]  {
+        width: 100%;
+        max-width: 500%S;
+        height: 40px;
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+      
+      }
+      input[type="text"], input[type="email"], input[type="tel"], input[type="number"],[for="size"] input[type="address"] input[type="date"] select :hover{
+
+      background-color: bisque;
+      border-color: mediumorchid;
+      box-shadow: #ccc;
+    }
+      
+      button[type="submit"] {
+        width: 100%;
+        max-width: 300px;
+        height: 40px;
+        background-color:slategrey;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+      
+        border: none;
+        border-radius: 5px;
+        transition: background-color 0.5s;
+        cursor: pointer;
+      }
+      
+      button[type="submit"]:hover {
+        background-color: #3e8e41;
+        background-color: olive;
+        color: purple;
+        
+    }
+    button[type="submit"] a {
+        color: inherit;
+        text-decoration: none;
+    }
+      </style>
+
+
+</head>
+<body>
+    <form>
+        <h1>Order Placement</h1>
+        <h2>Customer Information</h2>
+        <div class="form-container">
+          <div class="form-section">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-section">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-section">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="form-section">
+            <label for="address">Address:</label>
+            <input type="text" id="address" name="address" required>
+          </div>
+          <div class="form-section">
+            <label for="address">Apartment/City:</label>
+            <input type="text" id="address" name="address" required>
+          </div><div class="form-section">
+            <label for="address">Postal Code:</label>
+            <input type="text" id="postal code" name="Postal Code" required>
+          </div>
+
+
+        </div>
+       
+
+
+
+        <h2>Shipping Method </h2>
+        <div class="form-container">
+          
+          <div class="form-section">
+            <label>Payment Method:</label>
+            <div>
+                <input type="radio" id="credit-card" name="payment-method" value="credit-card" required>Debit/Credit card
+                <input type="radio" id="paypal" name="payment-method" value="paypal"> PayPal
+                <input type="radio" id="bank-transfer" name="payment-method" value="bank-transfer">Cash On Delivery
+            </div>
+            
+           
+        </div>
+        
+
+
+
+
+
+
+          <div class="form-section">
+            <label for="card-number">Card Number:</label>
+            <input type="text" id="card-number" name="card-number" required>
+          </div>
+          <div class="form-section">
+            <label for="expiration-date">Expiration Date:</label>
+            <input type="date" id="expiration-date" name="expiration-date" required>
+          </div>
+          <div class="form-section">
+            <label for="cvv">CVV:</label>
+            <input type="text" id="cvv" name="cvv" required>
+          </div>
+        </div>
+
+
+        <button type="submit">
+          <a href="thankyou.html">Place Order</a>
+        </button>
+        
+      </form>
+      
+      
+      
+</body>
+</html>

@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+   
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url(cont3.avif);
+    /* background-color: #f0f0f0; */
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* bar */
+.east-bar {
+    list-style-type: none;
+    margin: -4px -20px 0 -20px;
+    padding: 0;
+    background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.east-bar .nav-lo {
+    display: flex;
+    gap: 20px;
+}
+
+.east-bar .nav-lo a {
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.east-bar .nav-lo a:hover {
+    background-color: cadetblue;
+    border-radius: 5px;
+}
+
+.east-bar .pehnawa img {
+    height: 50px;
+    margin-right: 20px;
+}
+
+.east-bar .pehnawa {
+    margin-left: auto;
+}
+
+.child h1{
+    font-size: 19px;
+    margin: 0 auto;
+    text-align: center;
+    margin: 19px 0 12px 0;
+}
+
+#para{
+    font-size: 15px;
+    text-align: center;
+    margin: 2px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+li{
+    margin-top: -129px;
+    padding: 6px;
+    max-width: 100px;
+    height: auto; 
+}
+
+h3{
+    font-size: 25px;
+    margin: 50px 0 25px 0;
+}
+.contact{
+    background-color: rgb(166, 166, 166);
+}
+.container{
+    border: #f0f0f0;
+}
+.parent{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+.child{
+     border: 2px solid rgb(156, 152, 152);
+     padding: 12px;
+  width: 50%;
+  margin: 12px;
+  
+  
+}
+.child:hover{
+    box-shadow: 2px 2px 20px rgb(82, 80, 80);
+    background-color:rgb(174, 173, 173);
+}
+h1{
+    font-size: 48px;
+    text-align: center;
+    text-shadow: 2px 2px 20px rgb(82, 80, 80);
+}
+.image{
+    border: 2px solid white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 0 auto;
+    background: transparent;
+}
+.para{
+    float: left;
+    font-size: 20px;
+}
+.img{
+    text-align: right;
+    margin-top: -50px;
+}
+.left img{
+    width: 150px;
+    height: 150px;
+    background-color: transparent;
+    
+}
+.right{
+    margin: -154px 23px 0 0;
+    text-align: right;
+} 
