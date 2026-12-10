@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Converter</title>
+  <style>
+    .converter {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-items: center;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      width: 250px;
+      margin: 50px auto;
+      text-align: center;
+      font-family: Arial;
+    }
+    input, select, button {
+      margin: 10px;
+      padding: 8px;
+      width: 80%;
+    }
+
+    body {
+      background-color: #e0e0e0;
+      font-family: Arial, sans-serif;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="converter">
+  <h1>Temperature Converter</h1>
+  
+  <input type="number" id="inputTemp" placeholder="Enter temperature" />
+  
+  <select id="conversionType">
+    <option value="CtoF">Celsius to Fahrenheit</option>
+    <option value="FtoC">Fahrenheit to Celsius</option>
+  </select>
+  
+  <button onclick="convertTemp()">Convert</button>
+  
+  <p id="result">  </p>
+</div>
+<script>
+  function convertTemp() {
+    const tempInput = document.getElementById("inputTemp").value;
+    const type = document.getElementById("conversionType").value;
+    const result = document.getElementById("result");
+
+    if (tempInput === "") {
+      result.textContent = "Please enter a number.";
+      return;
+    }
+
+    // Convert input to a number
+    const temp = Number(tempInput);
+
+    if (type === "CtoF") {
+      const fahrenheit = (temp * 9 / 5) + 32;
+      result.textContent = temp + "°C = " + fahrenheit + "°F";
+    } else {
+      const celsius = (temp - 32) * 5 / 9;
+      result.textContent = temp + "°F = " + celsius + "°C";
+    }
+  }
+
+  // Function to clear the result when the user starts typing
+  function clearResult() {
+    document.getElementById("result").textContent = "";
+  }
+
+  // Add event listener to clear the result when input changes
+  document.getElementById("inputTemp").addEventListener("input", clearResult);
+</script>
+
+</body>
+</html>
