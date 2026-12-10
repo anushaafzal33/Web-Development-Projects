@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episodes</title>
+    <style>
+
+        
+.sidebar {
+    width: 400px;
+    padding: 20px;
+    padding-top: 2px;
+    display: flex;
+    
+    justify-content: space-between;
+    display: inline;
+    flex-direction: row-reverse;
+}
+    
+header {
+    background: #333;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  header nav a {
+    color: #00c6ff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
+  
+  header nav a:hover {
+    background: #00c6ff;
+    color: white;
+  }
+    .marquee {
+        behavior: alternate;
+        background-color:black;
+        padding: 10px;
+        margin:0%;
+     }
+    
+        .video-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+
+        }
+
+        .pics{
+            display:flex;
+            flex-wrap: wrap;
+            gap: 75px;
+        
+        }
+        .pics img {
+        transition: transform 0.3s ease;
+    }
+    .pics img:hover {
+        transform: scale(1.1);
+    }
+    .season {
+        height: 70px;
+    }
+    body{
+        background-color: rgb(10, 10, 9);
+    }
+    .text{
+        color: white;
+       
+    }
+    .epnum{
+        color: white;
+    }
+    .video .texttwo{
+        color: white;
+    }
+    .video.textthree{
+        color: white;
+    }
+    
+    </style>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="sidebar">
+    
+                <a href="index.html"> Main</a>
+                <a href="about.html"> About</a>
+                <a href="characters.html"> characters</a>
+                <a href="episodes.html"> Episodes</a>
+                <a href="gallery.html"> Gallery</a>
+               
+            </div> 
+        </nav>
+    </header>
+    <div class="pics">
+    
+        <img src="episode1.jpg" alt="Episode 1" title="Episode 1" width="340px">
+        <img src="episode3.jpg" alt="Episode 2" title="Episode 3" width="330px">
+        <img src="episode2.jpg" alt="Episode 3" title="Episode 2" width="330px">
+       
+    </div>
+<div class="epnum">
+    <h1>Oggy & the Cockroaches -> 
+        <li>SEASON 1</li></h1>
+</div>
+<div class="video-container">
+    <div class="text">
+        <h2>Episode 1</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="episode1video.mp4" type="video/mp4">
+    </video>
+    
+    <div class="text">
+    <h2>Episode 2</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="episode2vide.mp4" type="video/mp4">
+    </video>
+    
+
+    <div class="text">
+        <h2>Episode 3</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="episode3video.mp4" type="video/mp4">
+    </video>
+
+    <div class="text">
+        <h2>Episode 4</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="video4.mp4" type="video/mp4">
+    </video>
+
+    <div class="text">
+        <h2>Episode 5</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="video5.mp4" type="video/mp4">
+    </video>
+
+    <div class="text">
+        <h2>Episode 6</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="video6.mp4" type="video/mp4">
+    </video>
+
+    <div class="text">
+        <h2>Episode 7</h2>
+    </div>
+    <video width="320" height="240" controls none>
+        <source src="video7.mp4" type="video/mp4">
+    </video>
+   
+</div>
+<br/>
+        <br/>
+        <br/>
+        <br/><br/>
+        <br/>
+        <br/>
+        <br/>
+</body>
+</html>

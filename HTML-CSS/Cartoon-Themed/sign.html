@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign-up</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        *{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+      .container {
+        display: flex;        
+      }
+
+      .heading {
+        position: absolute;
+        top: 40%;
+        left: 18%;
+        font-size: 18px;
+        text-transform: capitalize;
+      }
+      img {
+        height: 100vh;
+        width: 108vh;
+      }
+      .sidebar {
+        height: 100vh;
+      }
+      .wrapper {
+        width: 105vh;
+        background-color: rgb(203, 166, 118);
+        height: 100vh;
+      }
+
+      .box {
+        padding: 12px;
+      }
+      input {
+        width: 100%;
+        height: 50px;
+        border-radius: 22px;
+        border: 2px solid black;
+      }
+      input::placeholder {
+        padding: 10px;
+        font-size: 15px;
+        color: rgb(203, 166, 118);
+        text-transform: capitalize;
+      }
+
+      p {
+        font-size: 12px;
+        text-align: center;
+        font-style: oblique
+      }
+      .subheading {
+        text-align: center;
+        font-size: 32px;
+      }
+
+      .btn {
+        font-size: 27px;
+        font-weight: bold;
+        padding: 5px;
+        border-radius: 22px;
+        width: 66%;
+        height: 50px;
+        margin-left: 57px;
+        color: rgb(203, 166, 118);
+        background-color: none;
+        cursor: pointer;
+        transition: 0.5s ease-in;
+      }
+
+      .btn:hover{
+        background-color: rgb(203, 166, 118);
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="heading">
+          <h1>
+            create your
+            <br />
+             account
+          </h1>
+        </div>
+        <img
+          src="./easter-bunnies-with-wood-sign-board-nature_43633-8701.avif"
+          alt="cartoon image"
+        />
+      </div>
+
+      <div class="wrapper">
+        <div class="subheading">
+          <h1>sign-up</h1>
+        </div>
+        <form action="index.html">
+          <div class="box">
+            <input type="text" name="email" placeholder="enter your email" required />
+          </div>
+
+          <div class="box">
+            <input
+              type="password"
+              name="password"
+              placeholder="enter your password" required maxlength="5" minlength="3"
+            />
+            <p>
+              Password should be at least 15 characters OR at least 8 characters
+              including a number and a lowercase letter.
+            </p>
+          </div>
+
+          <div class="box">
+            <input
+              type="text"
+              name="username"
+              placeholder="enter your username" required
+            />
+            <p>
+              Username may only contain alphanumeric characters or single
+              hyphens, and cannot begin or end with a hyphen.
+            </p>
+          </div>
+
+          <button type="submit" class="btn">sign-up</button>
+          <p>
+            By creating an account, you agree to the Terms of Service. For more
+            information about GitHub's privacy practices, see the GitHub Privacy
+            Statement. We'll occasionally send you account-related emails.
+          </p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
