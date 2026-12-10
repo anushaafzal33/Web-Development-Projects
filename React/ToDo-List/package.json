@@ -1,0 +1,17 @@
+{
+  "name": "middleware_task2",
+  "version": "1.0.0",
+  "main": "server.js",
+  "author": "Anusha Afzal",
+  "license": "MIT",
+  "scripts": {
+    "start:prod": "node ./server.js",
+    "start:dev": "nodemon ./server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
