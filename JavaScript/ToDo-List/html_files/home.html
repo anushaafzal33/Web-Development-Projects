@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url(/images/home.avif);
+      background-size: cover;
+      background-attachment: fixed;
+      
+    }
+
+    .navbar {
+      background-color: #385775;
+      color: white;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 30px;
+    }
+
+    .navbar button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 20px;
+    }
+
+    .navbar button:hover {
+      background-color: darkred;
+    }
+
+    .welcome-section {
+      text-align: center;
+      margin: 100px 0;
+      font-size: 25px;
+    }
+
+    .todo-container {
+      max-width: 400px;
+      margin: 20px auto;
+      background: rgb(175, 201, 211);
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .todo-container h2 {
+      text-align: center;
+      font-size: 33px;
+    }
+
+    #todo-form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    #todo-input {
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    
+    #todo-form button {
+      background-color: #385775;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    #todo-form button:hover {
+      background-color: #2c4a5e;
+    }
+
+    #todo-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    #todo-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      margin-bottom: 5px;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+
+    .delete-btn {
+      background: red;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .delete-btn:hover {
+      background: darkred;
+    }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .todo-container {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar button {
+        margin-top: 10px;
+    }
+
+    .welcome-section {
+        margin-top: 150px;
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .todo-container {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    #todo-input {
+        font-size: 14px;
+    }
+
+    #todo-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .delete-btn {
+        margin-top: 5px;
+        align-self: flex-end;
+    }
+    .welcome-section {
+        margin-top: 100px;
+        font-size: 20px;
+    }
+}
+
+    
+    
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <span id="username"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="welcome-section">
+    <h1>Stay Organized With Your Plan!</h1>
+  </div>
+
+  <div class="todo-container">
+    <h2> What's On Your Plate :)</h2>
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Enter your task" required>
+      <button type="submit">Add Task</button>
+    </form>
+    <ul id="todo-list">
+
+
+    </ul>
+  </div>
+
+  <script src="../java_script/home.js"></script>
+</body>
+</html>
